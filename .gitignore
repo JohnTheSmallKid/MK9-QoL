@@ -1,0 +1,21 @@
+# Build output
+build/
+tests/build/
+*.obj
+*.exp
+*.lib
+*.pdb
+*.asi
+*.dll
+
+# SDL3 development package (download it, see README)
+third_party/
+
+# Game-derived files: built locally from your own copy of the game
+mk9_qol_prompts.bin
+buttons_ps3_preview.png
+
+# Local research and logs
+research/
+*.log
+__pycache__/
